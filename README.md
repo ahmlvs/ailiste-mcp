@@ -1,5 +1,7 @@
 # ailiste MCP - new builds in Cyprus
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ahmlvs-ailiste-mcp-9cd206b5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ahmlvs-ailiste-mcp-9cd206b5)
+
 [![ToolSDK MCP Registry](https://badges.toolsdk.ai/badge/@toolsdk-remote/ailiste)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/#%40toolsdk-remote%2Failiste)
 [![M8ven Score](https://m8ven.ai/badge/mcp/ahmlvs-ailiste-mcp-drspeb?v=60b803359a5f18ee23bd67fac9c95a71&variant=verified)](https://m8ven.ai/mcp/ahmlvs-ailiste-mcp-drspeb?s=readme)
 [![ailiste MCP connector](https://glama.ai/mcp/connectors/app.ailiste/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/app.ailiste/mcp)
