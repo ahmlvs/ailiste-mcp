@@ -24,7 +24,7 @@ All five are read-only.
 | tool | what it answers |
 |---|---|
 | `search` | buildings, developers, districts and cities by name, in English, Greek, Russian, Ukrainian, Hebrew or Chinese - at most 8, each with its ailiste page |
-| `find_buildings` | new builds by city, district, developer, apartments or villas, bedrooms, construction stage, delivery year, sea view, pool, or seen by our team - 10 at a time |
+| `find_buildings` | new builds by city, district, developer, apartments or villas, bedrooms, construction stage, delivery year, sea view, pool, or seen by our team - 10 at a time; or around a point (`lat`, `lon`, `within_m`), the nearest first, each with its distance |
 | `get_building` | what a building's page says: developer, stage and the day we saw it, our photographs, delivery, floors, homes, bedrooms, sizes, the asking price it starts at, views, amenities |
 | `district_prices` | asking prices in a district or city for one kind and size of home: median, mean and middle half, per m² and for the whole home, with the sample and the day |
 | `get_developer` | a developer's buildings by city, stage and kind, and how many our team has visited |
